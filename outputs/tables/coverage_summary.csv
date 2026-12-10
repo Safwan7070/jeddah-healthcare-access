@@ -1,0 +1,21 @@
+facility_group,n_facilities,method,threshold,pop_covered,pop_outside,pct_covered
+hospital,83,Euclidean buffer,1 km,1.673914e+06,3.499534e+06,32.4
+hospital,83,Euclidean buffer,2 km,3.177354e+06,1.996095e+06,61.4
+primary_or_hospital,124,Euclidean buffer,1 km,2.116329e+06,3.05712e+06,40.9
+primary_or_hospital,124,Euclidean buffer,2 km,3.448992e+06,1.724458e+06,66.7
+any_medical,134,Euclidean buffer,1 km,2.193202e+06,2.980246e+06,42.4
+any_medical,134,Euclidean buffer,2 km,3.461501e+06,1.711948e+06,66.9
+pharmacy,233,Euclidean buffer,1 km,2.807805e+06,2.365644e+06,54.3
+pharmacy,233,Euclidean buffer,2 km,3.65524e+06,1.518209e+06,70.7
+hospital,83,Network drive time,5 min,2.077338e+06,3.09611e+06,40.2
+hospital,83,Network drive time,10 min,3.665762e+06,1.507686e+06,70.9
+hospital,83,Network drive time,15 min,4.43241e+06,741038.0,85.7
+primary_or_hospital,124,Network drive time,5 min,2.480596e+06,2.692853e+06,47.9
+primary_or_hospital,124,Network drive time,10 min,3.891593e+06,1.281856e+06,75.2
+primary_or_hospital,124,Network drive time,15 min,4.511138e+06,662311.0,87.2
+any_medical,134,Network drive time,5 min,2.509128e+06,2.664321e+06,48.5
+any_medical,134,Network drive time,10 min,3.897522e+06,1.275927e+06,75.3
+any_medical,134,Network drive time,15 min,4.519192e+06,654256.0,87.4
+pharmacy,233,Network drive time,5 min,2.952439e+06,2.22101e+06,57.1
+pharmacy,233,Network drive time,10 min,3.981541e+06,1.191908e+06,77.0
+pharmacy,233,Network drive time,15 min,4.59016e+06,583288.0,88.7

@@ -1,0 +1,13 @@
+,features
+districts,161
+places,165
+schools,275
+parks,821
+waste,33
+traffic_pois,2802
+crowd_pois,2696
+landuse,992
+healthcare_raw,372
+healthcare_in_aoi,367
+healthcare_clean,367
+roads,43656

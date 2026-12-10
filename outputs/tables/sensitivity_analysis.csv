@@ -1,0 +1,11 @@
+population_source,scenario,threshold_min,pct_covered
+ghsl_pop2020,free-flow,10,75.7
+ghsl_pop2020,free-flow,15,88.0
+worldpop2020,free-flow,10,62.20000076293945
+worldpop2020,free-flow,15,76.19999694824219
+meta_total2020,free-flow,10,54.29999923706055
+meta_total2020,free-flow,15,67.9000015258789
+ghsl_pop2020,peak x1.5,10,61.29999923706055
+ghsl_pop2020,peak x1.5,15,75.19999694824219
+ghsl_pop2020,peak x2.0,10,47.900001525878906
+ghsl_pop2020,peak x2.0,15,65.19999694824219

@@ -1,0 +1,8 @@
+,value
+total_population_ghsl,5173449.0
+pop_weighted_median_tt_hospital_min,5.99
+pop_weighted_mean_tt_hospital_min,8.75
+pop_weighted_mean_tt_primary_or_hospital_min,8.0
+elderly_60plus_in_gap_hexes(tt>10),80507.15
+under5_in_gap_hexes(tt>10),134818.81
+n_hot_spot_hexes,385.0
