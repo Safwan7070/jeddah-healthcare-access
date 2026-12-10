@@ -1,0 +1,7 @@
+data/raw/
+data/processed/*.gpkg
+data/processed/*.tif
+outputs/gis_export/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
